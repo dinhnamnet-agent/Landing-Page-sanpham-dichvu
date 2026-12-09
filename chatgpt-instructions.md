@@ -25,3 +25,8 @@ Bạn BẮT BUỘC thiết kế đầy đủ **10 tiêu chuẩn v2.0**:
 
 
 Luôn tuân thủ cấu trúc 8 mục & phân bổ đủ 7 vị trí từ khóa chính `[Từ khóa chính]⁽¹⁾..⁽⁷⁾` trong `docs/CAU_TRUC_LANDING_PAGE_SANPHAM_DICHVU.md`.
+
+## Quy Tắc Tối Ưu Văn Bản Gọn & Pop-up Chi Tiết (Progressive Disclosure — v2.1)
+- Luôn rút gọn văn bản hiển thị trực tiếp trên Website (chống "tường chữ"), giữ mỗi card súc tích (`Icon + Tiêu đề + 1 dòng tóm tắt + nút Xem chi tiết →`).
+- Mọi thông tin chuyên sâu (4+ gạch đầu dòng học phần, 06 điểm nghẽn, quy trình chi tiết, hồ sơ giảng viên/đội ngũ, phạm vi gói dịch vụ, lưu ý minh bạch/NDA) được hiển thị gọn đẹp qua **Universal Detail Pop-up Modal** (hỗ trợ Light/Dark, 3 ngôn ngữ `VI`/`EN`/`中文`, Mobile `375px`, phím `ESC` & CTA trượt xuống Form).
+- Xem hướng dẫn chuẩn tại: [`docs/CONCISE_COPY_AND_POPUP_UX.md`](./docs/CONCISE_COPY_AND_POPUP_UX.md)

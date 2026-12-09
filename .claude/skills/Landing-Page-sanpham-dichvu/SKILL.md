@@ -65,3 +65,7 @@ Cụm **`[TỪ KHÓA CHÍNH]`** phải xuất hiện tự nhiên và đúng đ�
 - Đặc tả chi tiết 8 mục & 7 vị trí từ khóa: `references/service-product-landing-structure.md` và `docs/CAU_TRUC_LANDING_PAGE_SANPHAM_DICHVU.md`
 - Brand Guideline mặc định: `docs/BRAND_ASSETS_NAM_NGUYEN.md`
 - Lõi tra cứu thiết kế 194 ngành: `scripts/search.py`
+## Quy Tắc Tối Ưu Nội Dung Gọn & Pop-up Xem Chi Tiết (Progressive Disclosure — Bắt Buộc)
+- **Không đổ tường chữ ra mặt trang:** Mỗi thẻ (Học phần, Vai trò, Điểm nghẽn, Gói dịch vụ, Quy trình, Case Study, Hồ sơ giảng viên) chỉ hiện **Icon/Badge + Tiêu đề ngắn + tối đa 1 dòng tóm tắt + nút `Xem chi tiết →`**.
+- **Hiển thị thông tin sâu bằng Pop-up Modal (`#detail-popup-modal`):** Giữ nội dung đầy đủ trong `.popup-detail-source[hidden]` để bảo toàn **100% SEO & 3 ngôn ngữ (`VI`/`EN`/`中文`)**, hỗ trợ Light/Dark tương phản cao, điều hướng `← Trước / Tiếp →`, phím `ESC`, bottom-sheet Mobile `375px` (`0px` tràn ngang) và nút CTA cuộn thẳng xuống Form `#form`.
+- Chi tiết kỹ thuật & Verify-Loop 4 ảnh Pop-up: `docs/CONCISE_COPY_AND_POPUP_UX.md` (`references/concise-copy-popup-ux.md`).

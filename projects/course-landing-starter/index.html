@@ -6724,6 +6724,636 @@
         animation-duration: 0.01ms !important;
       }
     }
+  
+    /* =========================================================
+       CONCISE PROGRESSIVE DISCLOSURE & PREMIUM DETAIL POP-UP
+       ========================================================= */
+    .popup-detail-source[hidden] {
+      display: none !important;
+    }
+
+    .compact-summary-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    .compact-chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .compact-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 12px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 500;
+      color: var(--color-foreground);
+      background: var(--color-surface);
+      border: 1px solid var(--color-border-strong);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .compact-chip-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 22px;
+      height: 22px;
+      padding: 0 5px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--color-on-accent);
+      background: var(--gradient-cta);
+    }
+
+    .popup-trigger-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 15px;
+      border-radius: 999px;
+      border: 1px solid var(--color-accent-border);
+      background: var(--color-accent-soft);
+      color: var(--color-accent);
+      font-size: 0.85rem;
+      font-weight: 600;
+      line-height: 1.25;
+      cursor: pointer;
+      transition: transform var(--transition-fast), background var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast), box-shadow var(--transition-fast);
+    }
+
+    .popup-trigger-btn svg {
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
+      transition: transform var(--transition-fast);
+    }
+
+    .popup-trigger-btn:hover {
+      background: var(--gradient-cta);
+      border-color: transparent;
+      color: #FFFFFF;
+      transform: translateY(-1px);
+      box-shadow: 0 8px 18px rgba(37, 99, 235, 0.24);
+    }
+
+    .popup-trigger-btn:hover svg {
+      transform: translateX(2px);
+    }
+
+    .section-navy .popup-trigger-btn,
+    .diagnostic-box .popup-trigger-btn {
+      background: rgba(56, 189, 248, 0.18);
+      border-color: rgba(103, 232, 249, 0.48);
+      color: #E0F2FE;
+    }
+
+    .section-navy .popup-trigger-btn:hover,
+    .diagnostic-box .popup-trigger-btn:hover {
+      background: linear-gradient(135deg, #38BDF8 0%, #818CF8 100%);
+      color: #07142B;
+    }
+
+    /* Compact Interactive Role Cards */
+    .role-card.is-compact {
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 20px;
+    }
+
+    .role-card.is-compact .role-card-top {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .role-card.is-compact .role-icon {
+      margin-bottom: 0;
+      flex-shrink: 0;
+    }
+
+    .role-card.is-compact h3 {
+      font-size: 1.02rem;
+      margin: 0;
+    }
+
+    .role-card.is-compact .card-popup-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 10px;
+      border-top: 1px dashed var(--color-border);
+    }
+
+    /* Compact Process Steps */
+    .process-step.is-compact {
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 18px;
+      transition: transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
+    }
+
+    .process-step.is-compact:hover {
+      transform: translateY(-2px);
+      border-color: var(--color-accent);
+      box-shadow: var(--shadow-md);
+    }
+
+    .process-step.is-compact .popup-inline-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--color-accent);
+      background: none;
+      border: 0;
+      padding: 0;
+      cursor: pointer;
+    }
+
+    /* Compact Logistics Bar */
+    .logistics-compact-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-top: 26px;
+      padding: 16px 20px;
+      border-radius: var(--radius-lg);
+      background: var(--color-surface);
+      border: 1px solid var(--color-border-strong);
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* Compact Module Cards (13 Modules) */
+    .module-card.is-compact {
+      cursor: pointer;
+      padding: 20px;
+      gap: 14px;
+      transition: transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
+    }
+
+    .module-card.is-compact:hover {
+      transform: translateY(-3px);
+      border-color: var(--color-accent);
+      box-shadow: var(--shadow-md);
+    }
+
+    .module-card.is-compact .module-deliverable {
+      margin-top: 0;
+      padding: 10px 12px;
+      font-size: 0.86rem;
+    }
+
+    .module-card-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 4px;
+    }
+
+    .module-meta-pill {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--color-muted-foreground);
+    }
+
+    /* Clickable Deliverable Cards */
+    .deliverable-card.is-clickable {
+      cursor: pointer;
+      transition: transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
+    }
+
+    .deliverable-card.is-clickable:hover {
+      transform: translateY(-3px);
+      border-color: var(--color-accent);
+      box-shadow: var(--shadow-md);
+    }
+
+    .deliverable-card-hint {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      margin-top: 8px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--color-accent);
+    }
+
+    .compact-notice-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 24px;
+      padding: 14px 18px;
+      border-radius: var(--radius-lg);
+      background: var(--color-surface);
+      border: 1px solid var(--color-border-strong);
+      font-size: 0.9rem;
+      color: var(--color-muted-foreground);
+    }
+
+    /* Instructor Compact Bio Trigger Box */
+    .instructor-bio-compact {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 20px;
+      padding: 18px 20px;
+      border-radius: var(--radius-lg);
+      background: var(--band-navy-surface);
+      border: 1px solid var(--band-navy-border);
+    }
+
+    .instructor-bio-compact p {
+      flex: 1 1 280px;
+      font-size: 0.94rem;
+      line-height: 1.58;
+      color: var(--band-navy-muted);
+    }
+
+    /* =========================================================
+       UNIVERSAL DETAIL POP-UP MODAL (LIGHT + DARK + MOBILE)
+       ========================================================= */
+    .detail-modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 2500;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background: rgba(3, 11, 24, 0.72);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 220ms ease, visibility 220ms ease;
+    }
+
+    .detail-modal-backdrop.is-open {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    .detail-modal-dialog {
+      position: relative;
+      width: 100%;
+      max-width: 760px;
+      max-height: 86vh;
+      display: flex;
+      flex-direction: column;
+      border-radius: 20px;
+      background: var(--color-surface);
+      color: var(--color-foreground);
+      border: 1px solid var(--color-border-strong);
+      box-shadow: 0 28px 64px rgba(3, 11, 24, 0.45);
+      overflow: hidden;
+      transform: translateY(14px) scale(0.96);
+      transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .detail-modal-backdrop.is-open .detail-modal-dialog {
+      transform: translateY(0) scale(1);
+    }
+
+    .detail-modal-accent {
+      height: 4px;
+      width: 100%;
+      background: var(--gradient-progress);
+      flex-shrink: 0;
+    }
+
+    .detail-modal-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 20px 24px 16px;
+      border-bottom: 1px solid var(--color-border);
+      flex-shrink: 0;
+    }
+
+    .detail-modal-eyebrow {
+      display: inline-block;
+      margin-bottom: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--color-accent);
+      background: var(--color-accent-soft);
+      border: 1px solid var(--color-accent-border);
+    }
+
+    .detail-modal-title {
+      margin: 0;
+      font-size: clamp(1.12rem, 2vw, 1.42rem);
+      font-weight: 700;
+      line-height: 1.32;
+      color: var(--color-primary);
+    }
+
+    .detail-modal-close {
+      width: 40px;
+      height: 40px;
+      border-radius: 999px;
+      border: 1px solid var(--color-border-strong);
+      background: var(--color-surface-subtle);
+      color: var(--color-foreground);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: background var(--transition-fast), color var(--transition-fast), transform var(--transition-fast);
+    }
+
+    .detail-modal-close:hover {
+      background: var(--color-destructive-soft);
+      color: var(--color-destructive);
+      border-color: var(--color-destructive);
+      transform: rotate(90deg);
+    }
+
+    .detail-modal-body {
+      padding: 20px 24px;
+      overflow-y: auto;
+      font-size: 0.96rem;
+      line-height: 1.66;
+      color: var(--color-foreground);
+    }
+
+    .detail-modal-body .module-list {
+      margin: 0 0 18px;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 10px;
+    }
+
+    .detail-modal-body .module-list li {
+      position: relative;
+      padding: 11px 14px 11px 38px;
+      border-radius: 12px;
+      background: var(--color-surface-subtle);
+      border: 1px solid var(--color-border);
+      color: var(--color-foreground);
+    }
+
+    .detail-modal-body .module-list li::before {
+      content: "✓";
+      position: absolute;
+      left: 14px;
+      top: 11px;
+      width: auto;
+      height: auto;
+      border-radius: 0;
+      background: transparent !important;
+      font-weight: 700;
+      color: var(--color-accent);
+    }
+
+    .detail-modal-body .module-list li::after {
+      display: none !important;
+      content: none !important;
+    }
+
+    .detail-modal-body .module-deliverable {
+      margin-top: 8px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: var(--color-accent-soft);
+      border: 1px solid var(--color-accent-border);
+      color: var(--color-foreground);
+    }
+
+    .detail-modal-body .bottleneck-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .detail-modal-body .bottleneck-item {
+      background: var(--color-surface-subtle) !important;
+      border: 1px solid var(--color-border-strong) !important;
+      color: var(--color-foreground) !important;
+      padding: 14px 16px;
+      border-radius: 12px;
+    }
+
+    .detail-modal-body .bottleneck-item p {
+      color: var(--color-foreground) !important;
+      opacity: 1 !important;
+    }
+
+    .detail-modal-body .bottleneck-num {
+      background: var(--gradient-cta) !important;
+      color: #FFFFFF !important;
+      border: 0 !important;
+    }
+
+    .detail-modal-body .process-steps {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .detail-modal-body .process-step {
+      background: var(--color-surface-subtle) !important;
+      border: 1px solid var(--color-border-strong) !important;
+      color: var(--color-foreground) !important;
+      padding: 14px 16px;
+      border-radius: 12px;
+    }
+
+    .detail-modal-body .process-step h4,
+    .detail-modal-body .process-step p {
+      color: var(--color-foreground) !important;
+    }
+
+    .detail-modal-body .transparent-notice {
+      margin-top: 0;
+      background: var(--color-surface-subtle);
+      border: 1px solid var(--color-border-strong);
+      color: var(--color-foreground);
+    }
+
+    .detail-modal-nav[hidden] {
+      display: none !important;
+    }
+
+    .detail-modal-body .instructor-bio-cols {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .detail-modal-body .bio-panel {
+      background: var(--color-surface-subtle);
+      border: 1px solid var(--color-border-strong);
+      border-radius: 14px;
+      padding: 16px 18px;
+      color: var(--color-foreground);
+    }
+
+    .detail-modal-body .bio-panel h3 {
+      color: var(--color-primary);
+      margin-bottom: 10px;
+      font-size: 1rem;
+    }
+
+    .detail-modal-body .bio-list {
+      margin: 0;
+      padding-left: 18px;
+      display: grid;
+      gap: 8px;
+      color: var(--color-muted-foreground);
+    }
+
+    .detail-modal-body .logistics-grid {
+      margin-top: 0;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .detail-modal-body .role-popup-box {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 18px;
+      border-radius: 14px;
+      background: var(--color-surface-subtle);
+      border: 1px solid var(--color-border-strong);
+    }
+
+    .detail-modal-body .role-popup-box p {
+      font-size: 1rem;
+      line-height: 1.65;
+      color: var(--color-foreground);
+    }
+
+    .detail-modal-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 24px 18px;
+      border-top: 1px solid var(--color-border);
+      background: var(--color-surface-subtle);
+      flex-shrink: 0;
+    }
+
+    .detail-modal-nav {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .detail-modal-nav-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 13px;
+      border-radius: 10px;
+      border: 1px solid var(--color-border-strong);
+      background: var(--color-surface);
+      color: var(--color-foreground);
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: border-color var(--transition-fast), color var(--transition-fast);
+    }
+
+    .detail-modal-nav-btn:hover {
+      border-color: var(--color-accent);
+      color: var(--color-accent);
+    }
+
+    .detail-modal-cta {
+      margin-left: auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 10px;
+      border: 0;
+      background: var(--gradient-cta);
+      color: #FFFFFF;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(37, 99, 235, 0.25);
+      transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+    }
+
+    .detail-modal-cta:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 12px 24px rgba(109, 40, 217, 0.3);
+    }
+
+    body.is-modal-open {
+      overflow: hidden;
+    }
+
+    @media (max-width: 680px) {
+      .detail-modal-backdrop {
+        padding: 10px;
+        align-items: flex-end;
+      }
+      .detail-modal-dialog {
+        max-height: 88vh;
+        border-radius: 18px 18px 12px 12px;
+      }
+      .detail-modal-header {
+        padding: 16px 16px 12px;
+      }
+      .detail-modal-body {
+        padding: 14px 16px;
+      }
+      .detail-modal-footer {
+        padding: 12px 16px 14px;
+      }
+      .detail-modal-body .bottleneck-grid,
+      .detail-modal-body .instructor-bio-cols,
+      .detail-modal-body .logistics-grid {
+        grid-template-columns: 1fr;
+      }
+      .detail-modal-cta {
+        width: 100%;
+        justify-content: center;
+      }
+    }
+
   </style>
 </head>
 <body>
@@ -7225,7 +7855,7 @@
           <div class="eyebrow">01 - CHẨN ĐOÁN HIỆN TRẠNG &amp; ĐỐI TƯỢNG THAM GIA</div>
           <h2 id="doi-tuong-heading">Giải quyết 06 điểm nghẽn kinh doanh và chuẩn hóa năng lực cho 06 nhóm vai trò</h2>
           <p class="section-lead">
-            Sau khóa học, mỗi học viên xây dựng được bộ công cụ Marketing và Bán hàng bằng A.I dựa trên chính sản phẩm, dịch vụ và dữ liệu phù hợp của doanh nghiệp.
+            Xây dựng bộ công cụ Marketing &amp; Bán hàng bằng A.I trực tiếp trên dữ liệu doanh nghiệp. Nhấn từng thẻ để xem chi tiết.
           </p>
         </div>
 
@@ -7237,7 +7867,22 @@
             </div>
             <p>Không dừng ở việc thử nghiệm công cụ rời rạc, chương trình xử lý đồng bộ toàn chuỗi Marketing - Bán hàng - CSKH.</p>
           </div>
-          <div class="bottleneck-grid">
+                    <div class="compact-summary-bar">
+            <div class="compact-chip-row">
+              <span class="compact-chip"><span class="compact-chip-num tabular">01</span><span>Quảng cáo tốn ngân sách</span></span>
+              <span class="compact-chip"><span class="compact-chip-num tabular">02</span><span>Nội dung rời rạc</span></span>
+              <span class="compact-chip"><span class="compact-chip-num tabular">03</span><span>Sale-kit thiếu đồng bộ</span></span>
+              <span class="compact-chip"><span class="compact-chip-num tabular">04</span><span>Phản hồi khách chậm</span></span>
+              <span class="compact-chip"><span class="compact-chip-num tabular">05</span><span>Dữ liệu phân tán</span></span>
+              <span class="compact-chip"><span class="compact-chip-num tabular">06</span><span>Thiếu Dashboard KPI</span></span>
+            </div>
+            <button type="button" class="popup-trigger-btn" data-popup-open="bottlenecks">
+              <span>Xem chi tiết 06 điểm nghẽn</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+            </button>
+          </div>
+          <div class="popup-detail-source" id="popup-src-bottlenecks" data-popup-eyebrow="CHẨN ĐOÁN DOANH NGHIỆP" data-popup-title="06 điểm nghẽn kinh doanh khóa học giúp xử lý dứt điểm" hidden>
+<div class="bottleneck-grid">
             <div class="bottleneck-item">
               <span class="bottleneck-num tabular">01</span>
               <p>Quảng cáo chưa tiếp cận đúng khách hàng mục tiêu, tốn ngân sách thử nghiệm.</p>
@@ -7263,55 +7908,164 @@
               <p>Chưa có hệ thống KPI và Dashboard đo lường chính xác hiệu quả tạo doanh thu.</p>
             </div>
           </div>
-        </div>
+                  </div><!-- /popup-detail-source -->
+</div>
 
         <div class="roles-grid">
-          <article class="role-card">
-            <div class="role-icon">
+                    <article class="role-card is-compact" data-popup-group="role" data-popup-idx="0" tabindex="0" role="button" aria-label="Xem chi tiết CEO, Chủ doanh nghiệp">
+            <div class="role-card-top">
+              <div class="role-icon">
               <img src="assets/images/icons/leadership.png" alt="" class="flaticon-icon" width="36" height="36" loading="lazy" aria-hidden="true" decoding="async">
             </div>
-            <h3>CEO, Chủ doanh nghiệp</h3>
-            <p>Muốn xây dựng hệ thống Marketing và bán hàng tinh gọn, nâng cao hiệu suất và giảm công việc thủ công.</p>
+              <h3>CEO, Chủ doanh nghiệp</h3>
+            </div>
+            <div class="card-popup-foot">
+              <span class="module-meta-pill">Giải pháp thực chiến theo vai trò</span>
+              <button type="button" class="popup-trigger-btn" data-popup-group="role" data-popup-idx="0">
+                <span>Xem chi tiết</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+              </button>
+            </div>
+            <div class="popup-detail-source" hidden>
+              <div class="role-popup-box">
+                <div class="role-icon">
+              <img src="assets/images/icons/leadership.png" alt="" class="flaticon-icon" width="36" height="36" loading="lazy" aria-hidden="true" decoding="async">
+            </div>
+                <div>
+                  <p>Muốn xây dựng hệ thống Marketing và bán hàng tinh gọn, nâng cao hiệu suất và giảm công việc thủ công.</p>
+                </div>
+              </div>
+            </div><!-- /popup-detail-source -->
           </article>
 
-          <article class="role-card">
-            <div class="role-icon">
+                    <article class="role-card is-compact" data-popup-group="role" data-popup-idx="1" tabindex="0" role="button" aria-label="Xem chi tiết Giám đốc / Trưởng phòng Marketing">
+            <div class="role-card-top">
+              <div class="role-icon">
               <img src="assets/images/icons/strategy.png" alt="" class="flaticon-icon" width="36" height="36" loading="lazy" aria-hidden="true" decoding="async">
             </div>
-            <h3>Giám đốc / Trưởng phòng Marketing</h3>
-            <p>Cần nghiên cứu thị trường, xây dựng chiến lược, kế hoạch Content và quản lý chiến dịch bằng dữ liệu.</p>
+              <h3>Giám đốc / Trưởng phòng Marketing</h3>
+            </div>
+            <div class="card-popup-foot">
+              <span class="module-meta-pill">Giải pháp thực chiến theo vai trò</span>
+              <button type="button" class="popup-trigger-btn" data-popup-group="role" data-popup-idx="1">
+                <span>Xem chi tiết</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+              </button>
+            </div>
+            <div class="popup-detail-source" hidden>
+              <div class="role-popup-box">
+                <div class="role-icon">
+              <img src="assets/images/icons/strategy.png" alt="" class="flaticon-icon" width="36" height="36" loading="lazy" aria-hidden="true" decoding="async">
+            </div>
+                <div>
+                  <p>Cần nghiên cứu thị trường, xây dựng chiến lược, kế hoạch Content và quản lý chiến dịch bằng dữ liệu.</p>
+                </div>
+              </div>
+            </div><!-- /popup-detail-source -->
           </article>
 
-          <article class="role-card">
-            <div class="role-icon">
+                    <article class="role-card is-compact" data-popup-group="role" data-popup-idx="2" tabindex="0" role="button" aria-label="Xem chi tiết Giám đốc / Trưởng phòng Kinh doanh">
+            <div class="role-card-top">
+              <div class="role-icon">
               <img src="assets/images/icons/sales-growth.png" alt="" class="flaticon-icon" width="36" height="36" loading="lazy" aria-hidden="true" decoding="async">
             </div>
-            <h3>Giám đốc / Trưởng phòng Kinh doanh</h3>
-            <p>Muốn chuẩn hóa Sale-kit, kịch bản tư vấn, quy trình bán hàng và quản lý khách hàng tiềm năng.</p>
+              <h3>Giám đốc / Trưởng phòng Kinh doanh</h3>
+            </div>
+            <div class="card-popup-foot">
+              <span class="module-meta-pill">Giải pháp thực chiến theo vai trò</span>
+              <button type="button" class="popup-trigger-btn" data-popup-group="role" data-popup-idx="2">
+                <span>Xem chi tiết</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+              </button>
+            </div>
+            <div class="popup-detail-source" hidden>
+              <div class="role-popup-box">
+                <div class="role-icon">
+              <img src="assets/images/icons/sales-growth.png" alt="" class="flaticon-icon" width="36" height="36" loading="lazy" aria-hidden="true" decoding="async">
+            </div>
+                <div>
+                  <p>Muốn chuẩn hóa Sale-kit, kịch bản tư vấn, quy trình bán hàng và quản lý khách hàng tiềm năng.</p>
+                </div>
+              </div>
+            </div><!-- /popup-detail-source -->
           </article>
 
-          <article class="role-card">
-            <div class="role-icon">
+                    <article class="role-card is-compact" data-popup-group="role" data-popup-idx="3" tabindex="0" role="button" aria-label="Xem chi tiết Nhân viên Marketing, Content, Social Media">
+            <div class="role-card-top">
+              <div class="role-icon">
               <img src="assets/images/icons/social-media.png" alt="" class="flaticon-icon" width="36" height="36" loading="lazy" aria-hidden="true" decoding="async">
             </div>
-            <h3>Nhân viên Marketing, Content, Social Media</h3>
-            <p>Muốn tăng tốc sản xuất bài viết, hình ảnh, video và nội dung đa nền tảng đồng nhất thương hiệu.</p>
+              <h3>Nhân viên Marketing, Content, Social Media</h3>
+            </div>
+            <div class="card-popup-foot">
+              <span class="module-meta-pill">Giải pháp thực chiến theo vai trò</span>
+              <button type="button" class="popup-trigger-btn" data-popup-group="role" data-popup-idx="3">
+                <span>Xem chi tiết</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+              </button>
+            </div>
+            <div class="popup-detail-source" hidden>
+              <div class="role-popup-box">
+                <div class="role-icon">
+              <img src="assets/images/icons/social-media.png" alt="" class="flaticon-icon" width="36" height="36" loading="lazy" aria-hidden="true" decoding="async">
+            </div>
+                <div>
+                  <p>Muốn tăng tốc sản xuất bài viết, hình ảnh, video và nội dung đa nền tảng đồng nhất thương hiệu.</p>
+                </div>
+              </div>
+            </div><!-- /popup-detail-source -->
           </article>
 
-          <article class="role-card">
-            <div class="role-icon">
+                    <article class="role-card is-compact" data-popup-group="role" data-popup-idx="4" tabindex="0" role="button" aria-label="Xem chi tiết Nhân viên Kinh doanh, Tư vấn viên">
+            <div class="role-card-top">
+              <div class="role-icon">
               <img src="assets/images/icons/customer-service.png" alt="" class="flaticon-icon" width="36" height="36" loading="lazy" aria-hidden="true" decoding="async">
             </div>
-            <h3>Nhân viên Kinh doanh, Tư vấn viên</h3>
-            <p>Cần cá nhân hóa tư vấn, xử lý phản đối, theo dõi báo giá và chăm sóc khách hàng hiệu quả.</p>
+              <h3>Nhân viên Kinh doanh, Tư vấn viên</h3>
+            </div>
+            <div class="card-popup-foot">
+              <span class="module-meta-pill">Giải pháp thực chiến theo vai trò</span>
+              <button type="button" class="popup-trigger-btn" data-popup-group="role" data-popup-idx="4">
+                <span>Xem chi tiết</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+              </button>
+            </div>
+            <div class="popup-detail-source" hidden>
+              <div class="role-popup-box">
+                <div class="role-icon">
+              <img src="assets/images/icons/customer-service.png" alt="" class="flaticon-icon" width="36" height="36" loading="lazy" aria-hidden="true" decoding="async">
+            </div>
+                <div>
+                  <p>Cần cá nhân hóa tư vấn, xử lý phản đối, theo dõi báo giá và chăm sóc khách hàng hiệu quả.</p>
+                </div>
+              </div>
+            </div><!-- /popup-detail-source -->
           </article>
 
-          <article class="role-card">
-            <div class="role-icon">
+                    <article class="role-card is-compact" data-popup-group="role" data-popup-idx="5" tabindex="0" role="button" aria-label="Xem chi tiết CSKH, Phát triển thị trường &amp; Vận hành">
+            <div class="role-card-top">
+              <div class="role-icon">
               <img src="assets/images/icons/teamwork.png" alt="" class="flaticon-icon" width="36" height="36" loading="lazy" aria-hidden="true" decoding="async">
             </div>
-            <h3>CSKH, Phát triển thị trường &amp; Vận hành</h3>
-            <p>Muốn xây dựng quy trình phản hồi, thu thập nhu cầu và phối hợp dữ liệu khách hàng xuyên suốt.</p>
+              <h3>CSKH, Phát triển thị trường &amp; Vận hành</h3>
+            </div>
+            <div class="card-popup-foot">
+              <span class="module-meta-pill">Giải pháp thực chiến theo vai trò</span>
+              <button type="button" class="popup-trigger-btn" data-popup-group="role" data-popup-idx="5">
+                <span>Xem chi tiết</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+              </button>
+            </div>
+            <div class="popup-detail-source" hidden>
+              <div class="role-popup-box">
+                <div class="role-icon">
+              <img src="assets/images/icons/teamwork.png" alt="" class="flaticon-icon" width="36" height="36" loading="lazy" aria-hidden="true" decoding="async">
+            </div>
+                <div>
+                  <p>Muốn xây dựng quy trình phản hồi, thu thập nhu cầu và phối hợp dữ liệu khách hàng xuyên suốt.</p>
+                </div>
+              </div>
+            </div><!-- /popup-detail-source -->
           </article>
         </div>
       </div>
@@ -7324,7 +8078,7 @@
           <div class="eyebrow">02 - KẾT QUẢ ĐẠT ĐƯỢC &amp; PHƯƠNG PHÁP THỰC CHIẾN</div>
           <h2 id="ket-qua-heading">08 năng lực cốt lõi học viên làm chủ ngay sau 12 giờ huấn luyện</h2>
           <p class="section-lead">
-            Học viên không chỉ học cách sử dụng từng công cụ A.I riêng lẻ mà trực tiếp xây dựng một hệ thống Marketing - Bán hàng - Chăm sóc khách hàng dựa trên sản phẩm, dịch vụ và tình huống kinh doanh thực tế.
+            Xây dựng trọn hệ thống Marketing - Bán hàng - CSKH thực chiến trong 12 giờ.
           </p>
         </div>
 
@@ -7385,7 +8139,8 @@
             <h3>Quy trình huấn luyện thực chiến 04 bước</h3>
             <span class="process-note">Nguyên tắc vận hành: Sử dụng A.I có trách nhiệm, kiểm tra thông tin và bảo vệ dữ liệu doanh nghiệp.</span>
           </div>
-          <div class="process-steps">
+          <div class="popup-detail-source" id="popup-src-process" data-popup-eyebrow="PHƯƠNG PHÁP HUẤN LUYỆN" data-popup-title="Quy trình huấn luyện thực chiến 04 bước" hidden>
+<div class="process-steps">
             <div class="process-step">
               <div class="process-step-head">
                 <span class="process-step-num tabular">BƯỚC 01</span>
@@ -7417,6 +8172,53 @@
               </div>
               <h4>Ứng dụng</h4>
               <p>Đóng gói thành bản mẫu thực hành để đội ngũ áp dụng và mở rộng tại doanh nghiệp.</p>
+            </div>
+          </div>
+          </div><!-- /popup-detail-source -->
+          <div class="process-steps">
+                        <div class="process-step is-compact" data-popup-open="process" tabindex="0" role="button">
+              <div class="process-step-head">
+                <span class="process-step-num tabular">BƯỚC 01</span>
+                <span class="process-icon-tile"><img src="assets/images/icons/ux-design.png" alt="" class="flaticon-icon" width="26" height="26" loading="lazy" aria-hidden="true" decoding="async"></span>
+              </div>
+              <h4>Xây dựng</h4>
+              <button type="button" class="popup-inline-link" data-popup-open="process">
+                <span>Xem chi tiết</span> →
+              </button>
+              <div class="popup-detail-source" hidden><p>Phân tích sản phẩm, thị trường, chân dung khách hàng và thiết kế cấu trúc hệ thống.</p></div><!-- /popup-detail-source -->
+            </div>
+                        <div class="process-step is-compact" data-popup-open="process" tabindex="0" role="button">
+              <div class="process-step-head">
+                <span class="process-step-num tabular">BƯỚC 02</span>
+                <span class="process-icon-tile"><img src="assets/images/icons/security-shield.png" alt="" class="flaticon-icon" width="26" height="26" loading="lazy" aria-hidden="true" decoding="async"></span>
+              </div>
+              <h4>Kiểm tra</h4>
+              <button type="button" class="popup-inline-link" data-popup-open="process">
+                <span>Xem chi tiết</span> →
+              </button>
+              <div class="popup-detail-source" hidden><p>Đánh giá đầu ra trực tiếp tại lớp, kiểm chứng độ chính xác và tính an toàn dữ liệu.</p></div><!-- /popup-detail-source -->
+            </div>
+                        <div class="process-step is-compact" data-popup-open="process" tabindex="0" role="button">
+              <div class="process-step-head">
+                <span class="process-step-num tabular">BƯỚC 03</span>
+                <span class="process-icon-tile"><img src="assets/images/icons/automation.png" alt="" class="flaticon-icon" width="26" height="26" loading="lazy" aria-hidden="true" decoding="async"></span>
+              </div>
+              <h4>Hoàn thiện</h4>
+              <button type="button" class="popup-inline-link" data-popup-open="process">
+                <span>Xem chi tiết</span> →
+              </button>
+              <div class="popup-detail-source" hidden><p>Tinh chỉnh thông điệp, hình ảnh, Sale-kit, Landing Page và Trợ lý A.I sát thực tế.</p></div><!-- /popup-detail-source -->
+            </div>
+                        <div class="process-step is-compact" data-popup-open="process" tabindex="0" role="button">
+              <div class="process-step-head">
+                <span class="process-step-num tabular">BƯỚC 04</span>
+                <span class="process-icon-tile"><img src="assets/images/icons/data-report.png" alt="" class="flaticon-icon" width="26" height="26" loading="lazy" aria-hidden="true" decoding="async"></span>
+              </div>
+              <h4>Ứng dụng</h4>
+              <button type="button" class="popup-inline-link" data-popup-open="process">
+                <span>Xem chi tiết</span> →
+              </button>
+              <div class="popup-detail-source" hidden><p>Đóng gói thành bản mẫu thực hành để đội ngũ áp dụng và mở rộng tại doanh nghiệp.</p></div><!-- /popup-detail-source -->
             </div>
           </div>
         </div>
@@ -7505,7 +8307,19 @@
         </div>
 
         <!-- LOGISTICS SUMMARY -->
-        <div class="logistics-grid" aria-label="Thời lượng và hình thức tổ chức">
+                <div class="logistics-compact-bar">
+          <div class="compact-chip-row">
+            <span class="compact-chip"><strong>04 buổi · 12 giờ</strong></span>
+            <span class="compact-chip"><span>In-house / Online / Hybrid</span></span>
+            <span class="compact-chip"><span>Thực hành Laptop 100%</span></span>
+          </div>
+          <button type="button" class="popup-trigger-btn" data-popup-open="logistics">
+            <span>Xem chi tiết tổ chức &amp; chuẩn bị</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+          </button>
+        </div>
+        <div class="popup-detail-source" id="popup-src-logistics" data-popup-eyebrow="THÔNG TIN TỔ CHỨC" data-popup-title="Thời lượng, hình thức &amp; yêu cầu chuẩn bị khóa học" hidden>
+<div class="logistics-grid" aria-label="Thời lượng và hình thức tổ chức">
           <div class="logistics-cell">
             <span class="logistics-label">Thời lượng</span>
             <span class="logistics-value tabular">04 buổi x 03 giờ (tổng 12 giờ)</span>
@@ -7527,6 +8341,7 @@
             <span class="logistics-value">Máy tính xách tay cùng thông tin sản phẩm, dịch vụ, tài liệu bán hàng phù hợp</span>
           </div>
         </div>
+        </div><!-- /popup-detail-source -->
       </div>
     </section>
 
@@ -7546,7 +8361,7 @@
                 Đừng để đối thủ đi trước 1 năm về <span class="cta-highlight">hệ thống A.I Marketing &amp; Bán hàng</span>
               </p>
               <p class="cta-banner-desc">
-                Chỉ sau 04 buổi thực chiến, đội ngũ của anh/chị sở hữu trọn bộ quy trình tự động tạo khách hàng tiềm năng, chăm sóc và chốt đơn bằng A.I ngay trên dữ liệu doanh nghiệp.
+                Sau 04 buổi thực chiến, đội ngũ sở hữu trọn hệ thống thu hút, chăm sóc và chốt đơn bằng A.I.
               </p>
               <div class="cta-proof-pills">
                 <span class="cta-proof-pill">
@@ -7599,7 +8414,7 @@
           <div class="eyebrow">03 - NỘI DUNG ĐÀO TẠO CHI TIẾT</div>
           <h2 id="chuong-trinh-heading">Lộ trình 04 buổi - 13 học phần thực hành có sản phẩm đầu ra</h2>
           <p class="section-lead">
-            Mỗi học phần đi kèm danh mục nội dung thực hành cụ thể và 01 sản phẩm đầu ra bàn giao ngay trong buổi học. Chọn từng buổi để xem nhanh hoặc xem trọn bộ 04 buổi.
+            Chọn buổi học hoặc nhấn trực tiếp vào từng học phần để mở Pop-up xem chi tiết 04 nội dung thực hành.
           </p>
         </div>
 
@@ -7641,61 +8456,100 @@
             </div>
           </div>
           <div class="modules-grid three-col">
-            <article class="module-card">
+                        <article class="module-card is-compact" data-popup-group="module" data-popup-idx="0" tabindex="0" role="button" aria-label="Xem chi tiết PHẦN 01 - Phân tích sản phẩm và xác định lợi thế cạnh tranh">
               <div>
                 <div class="module-head">
                   <span class="module-code tabular">PHẦN 01</span>
                   <h4 class="module-title">Phân tích sản phẩm và xác định lợi thế cạnh tranh</h4>
                 </div>
+              </div>
+              <div class="module-deliverable">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                <span><strong>Sản phẩm thực hành:</strong> 01 phân tích sản phẩm và ma trận USP.</span>
+              </div>
+              <div class="module-card-actions">
+                <span class="module-meta-pill">04 nội dung thực hành</span>
+                <button type="button" class="popup-trigger-btn" data-popup-group="module" data-popup-idx="0">
+                  <span>Xem chi tiết</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </button>
+              </div>
+              <div class="popup-detail-source" hidden>
                 <ul class="module-list">
                   <li>Chuẩn hóa thông tin sản phẩm, giá và chính sách.</li>
                   <li>Phân tích tính năng, lợi ích, giá trị và USP.</li>
                   <li>Xác định yếu tố mua hàng và lợi thế cạnh tranh.</li>
                   <li>Viết mô tả sản phẩm chuẩn SEO, hỗ trợ bán hàng.</li>
                 </ul>
-              </div>
-              <div class="module-deliverable">
+                <div class="module-deliverable">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
                 <span><strong>Sản phẩm thực hành:</strong> 01 phân tích sản phẩm và ma trận USP.</span>
               </div>
+              </div><!-- /popup-detail-source -->
             </article>
 
-            <article class="module-card">
+                        <article class="module-card is-compact" data-popup-group="module" data-popup-idx="1" tabindex="0" role="button" aria-label="Xem chi tiết PHẦN 02 - Xây dựng chiến lược Marketing bằng A.I">
               <div>
                 <div class="module-head">
                   <span class="module-code tabular">PHẦN 02</span>
                   <h4 class="module-title">Xây dựng chiến lược Marketing bằng A.I</h4>
                 </div>
+              </div>
+              <div class="module-deliverable">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                <span><strong>Sản phẩm thực hành:</strong> 01 chiến lược Marketing và chân dung khách hàng.</span>
+              </div>
+              <div class="module-card-actions">
+                <span class="module-meta-pill">04 nội dung thực hành</span>
+                <button type="button" class="popup-trigger-btn" data-popup-group="module" data-popup-idx="1">
+                  <span>Xem chi tiết</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </button>
+              </div>
+              <div class="popup-detail-source" hidden>
                 <ul class="module-list">
                   <li>Phân tích thị trường, xu hướng và đối thủ.</li>
                   <li>Xác định ICP, phân khúc và nhu cầu khách hàng.</li>
                   <li>Phân tích SWOT, định vị và thông điệp Marketing.</li>
                   <li>Chọn kênh, phân bổ nguồn lực và lập kế hoạch 90 ngày.</li>
                 </ul>
-              </div>
-              <div class="module-deliverable">
+                <div class="module-deliverable">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
                 <span><strong>Sản phẩm thực hành:</strong> 01 chiến lược Marketing và chân dung khách hàng.</span>
               </div>
+              </div><!-- /popup-detail-source -->
             </article>
 
-            <article class="module-card">
+                        <article class="module-card is-compact" data-popup-group="module" data-popup-idx="2" tabindex="0" role="button" aria-label="Xem chi tiết PHẦN 03 - Thiết kế hành trình khách hàng và phễu bán hàng">
               <div>
                 <div class="module-head">
                   <span class="module-code tabular">PHẦN 03</span>
                   <h4 class="module-title">Thiết kế hành trình khách hàng và phễu bán hàng</h4>
                 </div>
+              </div>
+              <div class="module-deliverable">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                <span><strong>Sản phẩm thực hành:</strong> 01 hành trình khách hàng và phễu bán hàng.</span>
+              </div>
+              <div class="module-card-actions">
+                <span class="module-meta-pill">04 nội dung thực hành</span>
+                <button type="button" class="popup-trigger-btn" data-popup-group="module" data-popup-idx="2">
+                  <span>Xem chi tiết</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </button>
+              </div>
+              <div class="popup-detail-source" hidden>
                 <ul class="module-list">
                   <li>Vẽ hành trình khách hàng từ nhận biết đến giới thiệu.</li>
                   <li>Thiết kế phễu thu hút, nuôi dưỡng, chuyển đổi và chăm sóc.</li>
                   <li>Tạo Lead Magnet, phân loại khách và kịch bản tiếp cận.</li>
                   <li>Xác định KPI và điểm nghẽn từng giai đoạn.</li>
                 </ul>
-              </div>
-              <div class="module-deliverable">
+                <div class="module-deliverable">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
                 <span><strong>Sản phẩm thực hành:</strong> 01 hành trình khách hàng và phễu bán hàng.</span>
               </div>
+              </div><!-- /popup-detail-source -->
             </article>
           </div>
         </div>
@@ -7726,80 +8580,132 @@
             </div>
           </div>
           <div class="modules-grid">
-            <article class="module-card">
+                        <article class="module-card is-compact" data-popup-group="module" data-popup-idx="3" tabindex="0" role="button" aria-label="Xem chi tiết PHẦN 04 - Lập kế hoạch Content Marketing bằng A.I">
               <div>
                 <div class="module-head">
                   <span class="module-code tabular">PHẦN 04</span>
                   <h4 class="module-title">Lập kế hoạch Content Marketing bằng A.I</h4>
                 </div>
+              </div>
+              <div class="module-deliverable">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                <span><strong>Sản phẩm thực hành:</strong> 01 kế hoạch Content 30-90 ngày.</span>
+              </div>
+              <div class="module-card-actions">
+                <span class="module-meta-pill">04 nội dung thực hành</span>
+                <button type="button" class="popup-trigger-btn" data-popup-group="module" data-popup-idx="3">
+                  <span>Xem chi tiết</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </button>
+              </div>
+              <div class="popup-detail-source" hidden>
                 <ul class="module-list">
                   <li>Xác định mục tiêu, trụ cột nội dung theo hành trình.</li>
                   <li>Khai thác chủ đề từ nhu cầu và câu hỏi khách hàng.</li>
                   <li>Lập lịch Content 30-90 ngày theo từng kênh.</li>
                   <li>Thiết lập quy trình sản xuất, duyệt và KPI nội dung.</li>
                 </ul>
-              </div>
-              <div class="module-deliverable">
+                <div class="module-deliverable">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
                 <span><strong>Sản phẩm thực hành:</strong> 01 kế hoạch Content 30-90 ngày.</span>
               </div>
+              </div><!-- /popup-detail-source -->
             </article>
 
-            <article class="module-card">
+                        <article class="module-card is-compact" data-popup-group="module" data-popup-idx="4" tabindex="0" role="button" aria-label="Xem chi tiết PHẦN 05 - Sáng tạo nội dung bán hàng đa kênh">
               <div>
                 <div class="module-head">
                   <span class="module-code tabular">PHẦN 05</span>
                   <h4 class="module-title">Sáng tạo nội dung bán hàng đa kênh</h4>
                 </div>
+              </div>
+              <div class="module-deliverable">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                <span><strong>Sản phẩm thực hành:</strong> 01 bộ nội dung bán hàng đa kênh.</span>
+              </div>
+              <div class="module-card-actions">
+                <span class="module-meta-pill">04 nội dung thực hành</span>
+                <button type="button" class="popup-trigger-btn" data-popup-group="module" data-popup-idx="4">
+                  <span>Xem chi tiết</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </button>
+              </div>
+              <div class="popup-detail-source" hidden>
                 <ul class="module-list">
                   <li>Viết bài quảng cáo, giới thiệu sản phẩm và ưu đãi.</li>
                   <li>Viết theo cấu trúc: Nỗi đau - Giải pháp - Lợi ích - CTA.</li>
                   <li>Soạn nội dung Facebook, Zalo, Website, email và tư vấn.</li>
                   <li>Điều chỉnh thông điệp theo từng nhóm khách hàng.</li>
                 </ul>
-              </div>
-              <div class="module-deliverable">
+                <div class="module-deliverable">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
                 <span><strong>Sản phẩm thực hành:</strong> 01 bộ nội dung bán hàng đa kênh.</span>
               </div>
+              </div><!-- /popup-detail-source -->
             </article>
 
-            <article class="module-card">
+                        <article class="module-card is-compact" data-popup-group="module" data-popup-idx="5" tabindex="0" role="button" aria-label="Xem chi tiết PHẦN 06 - Thiết kế hình ảnh quảng cáo bằng A.I">
               <div>
                 <div class="module-head">
                   <span class="module-code tabular">PHẦN 06</span>
                   <h4 class="module-title">Thiết kế hình ảnh quảng cáo bằng A.I</h4>
                 </div>
+              </div>
+              <div class="module-deliverable">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                <span><strong>Sản phẩm thực hành:</strong> 01 bộ hình ảnh quảng cáo đa kênh.</span>
+              </div>
+              <div class="module-card-actions">
+                <span class="module-meta-pill">04 nội dung thực hành</span>
+                <button type="button" class="popup-trigger-btn" data-popup-group="module" data-popup-idx="5">
+                  <span>Xem chi tiết</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </button>
+              </div>
+              <div class="popup-detail-source" hidden>
                 <ul class="module-list">
                   <li>Tạo trợ lý hình ảnh theo sản phẩm và thương hiệu.</li>
                   <li>Thiết kế Banner, Poster, Infographic và ảnh mạng xã hội.</li>
                   <li>Tạo ảnh sản phẩm, nhân vật và nội dung quảng cáo.</li>
                   <li>Tối ưu bố cục, kích thước theo từng nền tảng.</li>
                 </ul>
-              </div>
-              <div class="module-deliverable">
+                <div class="module-deliverable">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
                 <span><strong>Sản phẩm thực hành:</strong> 01 bộ hình ảnh quảng cáo đa kênh.</span>
               </div>
+              </div><!-- /popup-detail-source -->
             </article>
 
-            <article class="module-card">
+                        <article class="module-card is-compact" data-popup-group="module" data-popup-idx="6" tabindex="0" role="button" aria-label="Xem chi tiết PHẦN 07 - Xây dựng kịch bản và sáng tạo Video bằng A.I">
               <div>
                 <div class="module-head">
                   <span class="module-code tabular">PHẦN 07</span>
                   <h4 class="module-title">Xây dựng kịch bản và sáng tạo Video bằng A.I</h4>
                 </div>
+              </div>
+              <div class="module-deliverable">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                <span><strong>Sản phẩm thực hành:</strong> 01 kịch bản và Video A.I mẫu.</span>
+              </div>
+              <div class="module-card-actions">
+                <span class="module-meta-pill">04 nội dung thực hành</span>
+                <button type="button" class="popup-trigger-btn" data-popup-group="module" data-popup-idx="6">
+                  <span>Xem chi tiết</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </button>
+              </div>
+              <div class="popup-detail-source" hidden>
                 <ul class="module-list">
                   <li>Xác định mục tiêu, khách hàng, Hook và thông điệp.</li>
                   <li>Viết kịch bản, Storyboard và phân cảnh bán hàng.</li>
                   <li>Tạo hình ảnh, nhân vật, giọng đọc và âm thanh A.I.</li>
                   <li>Hoàn thiện Video ngắn cho TikTok, Reels, Shorts và quảng cáo.</li>
                 </ul>
-              </div>
-              <div class="module-deliverable">
+                <div class="module-deliverable">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
                 <span><strong>Sản phẩm thực hành:</strong> 01 kịch bản và Video A.I mẫu.</span>
               </div>
+              </div><!-- /popup-detail-source -->
             </article>
           </div>
         </div>
@@ -7830,61 +8736,100 @@
             </div>
           </div>
           <div class="modules-grid three-col">
-            <article class="module-card">
+                        <article class="module-card is-compact" data-popup-group="module" data-popup-idx="7" tabindex="0" role="button" aria-label="Xem chi tiết PHẦN 08 - Xây dựng Sale-kit bán hàng bằng A.I">
               <div>
                 <div class="module-head">
                   <span class="module-code tabular">PHẦN 08</span>
                   <h4 class="module-title">Xây dựng Sale-kit bán hàng bằng A.I</h4>
                 </div>
+              </div>
+              <div class="module-deliverable">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                <span><strong>Sản phẩm thực hành:</strong> 01 bộ Sale-kit và tài liệu tư vấn.</span>
+              </div>
+              <div class="module-card-actions">
+                <span class="module-meta-pill">04 nội dung thực hành</span>
+                <button type="button" class="popup-trigger-btn" data-popup-group="module" data-popup-idx="7">
+                  <span>Xem chi tiết</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </button>
+              </div>
+              <div class="popup-detail-source" hidden>
                 <ul class="module-list">
                   <li>Tạo hồ sơ doanh nghiệp, Brochure, Catalogue và tài liệu sản phẩm.</li>
                   <li>Soạn bảng giá, gói dịch vụ, ưu đãi, Proposal và Case Study.</li>
                   <li>Tạo câu hỏi khai thác nhu cầu và kịch bản tư vấn.</li>
                   <li>Soạn FAQ, xử lý phản đối, theo dõi và chốt đơn.</li>
                 </ul>
-              </div>
-              <div class="module-deliverable">
+                <div class="module-deliverable">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
                 <span><strong>Sản phẩm thực hành:</strong> 01 bộ Sale-kit và tài liệu tư vấn.</span>
               </div>
+              </div><!-- /popup-detail-source -->
             </article>
 
-            <article class="module-card">
+                        <article class="module-card is-compact" data-popup-group="module" data-popup-idx="8" tabindex="0" role="button" aria-label="Xem chi tiết PHẦN 09 - Thiết kế Landing Page bán hàng bằng A.I">
               <div>
                 <div class="module-head">
                   <span class="module-code tabular">PHẦN 09</span>
                   <h4 class="module-title">Thiết kế Landing Page bán hàng bằng A.I</h4>
                 </div>
+              </div>
+              <div class="module-deliverable">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                <span><strong>Sản phẩm thực hành:</strong> 01 Landing Page bán hàng.</span>
+              </div>
+              <div class="module-card-actions">
+                <span class="module-meta-pill">04 nội dung thực hành</span>
+                <button type="button" class="popup-trigger-btn" data-popup-group="module" data-popup-idx="8">
+                  <span>Xem chi tiết</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </button>
+              </div>
+              <div class="popup-detail-source" hidden>
                 <ul class="module-list">
                   <li>Xác định mục tiêu và cấu trúc Landing Page.</li>
                   <li>Viết tiêu đề, giải pháp, lợi ích, bằng chứng và CTA.</li>
                   <li>Tạo hình ảnh, Banner và dựng trang bằng A.I/no-code.</li>
                   <li>Tích hợp biểu mẫu, tối ưu di động và thử nghiệm CTA.</li>
                 </ul>
-              </div>
-              <div class="module-deliverable">
+                <div class="module-deliverable">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
                 <span><strong>Sản phẩm thực hành:</strong> 01 Landing Page bán hàng.</span>
               </div>
+              </div><!-- /popup-detail-source -->
             </article>
 
-            <article class="module-card">
+                        <article class="module-card is-compact" data-popup-group="module" data-popup-idx="9" tabindex="0" role="button" aria-label="Xem chi tiết PHẦN 10 - Xây dựng Trợ lý A.I bán hàng">
               <div>
                 <div class="module-head">
                   <span class="module-code tabular">PHẦN 10</span>
                   <h4 class="module-title">Xây dựng Trợ lý A.I bán hàng</h4>
                 </div>
+              </div>
+              <div class="module-deliverable">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                <span><strong>Sản phẩm thực hành:</strong> 01 Trợ lý A.I bán hàng.</span>
+              </div>
+              <div class="module-card-actions">
+                <span class="module-meta-pill">04 nội dung thực hành</span>
+                <button type="button" class="popup-trigger-btn" data-popup-group="module" data-popup-idx="9">
+                  <span>Xem chi tiết</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </button>
+              </div>
+              <div class="popup-detail-source" hidden>
                 <ul class="module-list">
                   <li>Chuẩn hóa dữ liệu sản phẩm, giá, chính sách và FAQ.</li>
                   <li>Thiết lập Trợ lý A.I tư vấn theo nhu cầu khách hàng.</li>
                   <li>Thiết lập cách trả lời, giới hạn cam kết và chuyển nhân viên.</li>
                   <li>Kiểm thử tình huống và tối ưu câu trả lời.</li>
                 </ul>
-              </div>
-              <div class="module-deliverable">
+                <div class="module-deliverable">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
                 <span><strong>Sản phẩm thực hành:</strong> 01 Trợ lý A.I bán hàng.</span>
               </div>
+              </div><!-- /popup-detail-source -->
             </article>
           </div>
         </div>
@@ -7915,61 +8860,100 @@
             </div>
           </div>
           <div class="modules-grid three-col">
-            <article class="module-card">
+                        <article class="module-card is-compact" data-popup-group="module" data-popup-idx="10" tabindex="0" role="button" aria-label="Xem chi tiết PHẦN 11 - Xây dựng App báo giá, hợp đồng và chăm sóc khách hàng">
               <div>
                 <div class="module-head">
                   <span class="module-code tabular">PHẦN 11</span>
                   <h4 class="module-title">Xây dựng App báo giá, hợp đồng và chăm sóc khách hàng</h4>
                 </div>
+              </div>
+              <div class="module-deliverable">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                <span><strong>Sản phẩm thực hành:</strong> 01 App/Chatbot báo giá và chăm sóc khách.</span>
+              </div>
+              <div class="module-card-actions">
+                <span class="module-meta-pill">04 nội dung thực hành</span>
+                <button type="button" class="popup-trigger-btn" data-popup-group="module" data-popup-idx="10">
+                  <span>Xem chi tiết</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </button>
+              </div>
+              <div class="popup-detail-source" hidden>
                 <ul class="module-list">
                   <li>Xác định chức năng App, chuẩn hóa dữ liệu sản phẩm.</li>
                   <li>Tạo Chatbot trả lời FAQ và thu thập nhu cầu khách.</li>
                   <li>Tạo tin nhắn chào mừng, nhắc tư vấn và theo dõi báo giá.</li>
                   <li>Thiết kế chăm sóc sau mua, mua lại và nâng cấp.</li>
                 </ul>
-              </div>
-              <div class="module-deliverable">
+                <div class="module-deliverable">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
                 <span><strong>Sản phẩm thực hành:</strong> 01 App/Chatbot báo giá và chăm sóc khách.</span>
               </div>
+              </div><!-- /popup-detail-source -->
             </article>
 
-            <article class="module-card">
+                        <article class="module-card is-compact" data-popup-group="module" data-popup-idx="11" tabindex="0" role="button" aria-label="Xem chi tiết PHẦN 12 - Phân tích dữ liệu Marketing và bán hàng">
               <div>
                 <div class="module-head">
                   <span class="module-code tabular">PHẦN 12</span>
                   <h4 class="module-title">Phân tích dữ liệu Marketing và bán hàng</h4>
                 </div>
+              </div>
+              <div class="module-deliverable">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                <span><strong>Sản phẩm thực hành:</strong> 01 bộ KPI và Dashboard kinh doanh.</span>
+              </div>
+              <div class="module-card-actions">
+                <span class="module-meta-pill">04 nội dung thực hành</span>
+                <button type="button" class="popup-trigger-btn" data-popup-group="module" data-popup-idx="11">
+                  <span>Xem chi tiết</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </button>
+              </div>
+              <div class="popup-detail-source" hidden>
                 <ul class="module-list">
                   <li>Chuẩn hóa dữ liệu và thiết lập KPI kinh doanh.</li>
                   <li>Đo hiệu quả kênh, nội dung, chiến dịch và chuyển đổi.</li>
                   <li>Tạo Dashboard theo dõi ngân sách, khách hàng và doanh thu.</li>
                   <li>Dùng A.I phát hiện điểm nghẽn và đề xuất tối ưu.</li>
                 </ul>
-              </div>
-              <div class="module-deliverable">
+                <div class="module-deliverable">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
                 <span><strong>Sản phẩm thực hành:</strong> 01 bộ KPI và Dashboard kinh doanh.</span>
               </div>
+              </div><!-- /popup-detail-source -->
             </article>
 
-            <article class="module-card">
+                        <article class="module-card is-compact" data-popup-group="module" data-popup-idx="12" tabindex="0" role="button" aria-label="Xem chi tiết PHẦN 13 - CEO A.I - Trợ lý điều hành kinh doanh và Marketing">
               <div>
                 <div class="module-head">
                   <span class="module-code tabular">PHẦN 13</span>
                   <h4 class="module-title">CEO A.I - Trợ lý điều hành kinh doanh và Marketing</h4>
                 </div>
+              </div>
+              <div class="module-deliverable">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                <span><strong>Sản phẩm thực hành:</strong> 01 CEO A.I hỗ trợ điều hành.</span>
+              </div>
+              <div class="module-card-actions">
+                <span class="module-meta-pill">04 nội dung thực hành</span>
+                <button type="button" class="popup-trigger-btn" data-popup-group="module" data-popup-idx="12">
+                  <span>Xem chi tiết</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </button>
+              </div>
+              <div class="popup-detail-source" hidden>
                 <ul class="module-list">
                   <li>Tạo Trợ lý A.I theo vai trò và mục tiêu quản lý.</li>
                   <li>Tổng hợp báo cáo, KPI, chiến dịch và tiến độ.</li>
                   <li>Phân tích kết quả, cơ hội, rủi ro và tăng trưởng.</li>
                   <li>Chuyển biên bản họp thành nhiệm vụ, người phụ trách, hạn.</li>
                 </ul>
-              </div>
-              <div class="module-deliverable">
+                <div class="module-deliverable">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
                 <span><strong>Sản phẩm thực hành:</strong> 01 CEO A.I hỗ trợ điều hành.</span>
               </div>
+              </div><!-- /popup-detail-source -->
             </article>
           </div>
         </div>
@@ -7983,98 +8967,118 @@
           <div class="eyebrow">04 - ĐẦU RA HỮU HÌNH SAU KHÓA HỌC</div>
           <h2 id="san-pham-heading">Bộ 12 sản phẩm học viên hoàn thiện trực tiếp trong 12 giờ</h2>
           <p class="section-lead">
-            Mỗi học viên rời khóa học với 12 bản mẫu thực hành hoàn chỉnh gắn liền với sản phẩm, dịch vụ và mô hình vận hành của chính doanh nghiệp.
+            Nhấn vào từng sản phẩm để xem ngay học phần thực hành tương ứng.
           </p>
         </div>
 
         <div class="deliverables-grid">
-          <div class="deliverable-card">
+                    <div class="deliverable-card is-clickable" data-popup-group="module" data-popup-idx="0" tabindex="0" role="button">
             <div class="deliverable-head">
               <span class="deliverable-index tabular">01</span>
               <span class="deliverable-icon-tile"><img src="assets/images/icons/analysis.png" alt="" class="flaticon-icon" width="30" height="30" loading="lazy" aria-hidden="true" decoding="async"></span>
             </div>
             <p>01 bản phân tích sản phẩm, USP và lợi thế cạnh tranh.</p>
+            <span class="deliverable-card-hint"><span>Xem học phần</span> →</span>
           </div>
-          <div class="deliverable-card">
+                    <div class="deliverable-card is-clickable" data-popup-group="module" data-popup-idx="1" tabindex="0" role="button">
             <div class="deliverable-head">
               <span class="deliverable-index tabular">02</span>
               <span class="deliverable-icon-tile"><img src="assets/images/icons/strategy.png" alt="" class="flaticon-icon" width="30" height="30" loading="lazy" aria-hidden="true" decoding="async"></span>
             </div>
             <p>01 chiến lược Marketing và chân dung khách hàng mục tiêu.</p>
+            <span class="deliverable-card-hint"><span>Xem học phần</span> →</span>
           </div>
-          <div class="deliverable-card">
+                    <div class="deliverable-card is-clickable" data-popup-group="module" data-popup-idx="2" tabindex="0" role="button">
             <div class="deliverable-head">
               <span class="deliverable-index tabular">03</span>
               <span class="deliverable-icon-tile"><img src="assets/images/icons/sales-target.png" alt="" class="flaticon-icon" width="30" height="30" loading="lazy" aria-hidden="true" decoding="async"></span>
             </div>
             <p>01 bản đồ hành trình khách hàng và phễu bán hàng.</p>
+            <span class="deliverable-card-hint"><span>Xem học phần</span> →</span>
           </div>
-          <div class="deliverable-card">
+                    <div class="deliverable-card is-clickable" data-popup-group="module" data-popup-idx="3" tabindex="0" role="button">
             <div class="deliverable-head">
               <span class="deliverable-index tabular">04</span>
               <span class="deliverable-icon-tile"><img src="assets/images/icons/planning.png" alt="" class="flaticon-icon" width="30" height="30" loading="lazy" aria-hidden="true" decoding="async"></span>
             </div>
             <p>01 kế hoạch Content Marketing 30-90 ngày.</p>
+            <span class="deliverable-card-hint"><span>Xem học phần</span> →</span>
           </div>
-          <div class="deliverable-card">
+                    <div class="deliverable-card is-clickable" data-popup-group="module" data-popup-idx="4" tabindex="0" role="button">
             <div class="deliverable-head">
               <span class="deliverable-index tabular">05</span>
               <span class="deliverable-icon-tile"><img src="assets/images/icons/marketing-campaign.png" alt="" class="flaticon-icon" width="30" height="30" loading="lazy" aria-hidden="true" decoding="async"></span>
             </div>
             <p>01 bộ nội dung truyền thông và bán hàng đa kênh.</p>
+            <span class="deliverable-card-hint"><span>Xem học phần</span> →</span>
           </div>
-          <div class="deliverable-card">
+                    <div class="deliverable-card is-clickable" data-popup-group="module" data-popup-idx="6" tabindex="0" role="button">
             <div class="deliverable-head">
               <span class="deliverable-index tabular">06</span>
               <span class="deliverable-icon-tile"><img src="assets/images/icons/video-montage.png" alt="" class="flaticon-icon" width="30" height="30" loading="lazy" aria-hidden="true" decoding="async"></span>
             </div>
             <p>01 bộ hình ảnh quảng cáo và 01 Video A.I mẫu.</p>
+            <span class="deliverable-card-hint"><span>Xem học phần</span> →</span>
           </div>
-          <div class="deliverable-card">
+                    <div class="deliverable-card is-clickable" data-popup-group="module" data-popup-idx="7" tabindex="0" role="button">
             <div class="deliverable-head">
               <span class="deliverable-index tabular">07</span>
               <span class="deliverable-icon-tile"><img src="assets/images/icons/sales-growth.png" alt="" class="flaticon-icon" width="30" height="30" loading="lazy" aria-hidden="true" decoding="async"></span>
             </div>
             <p>01 bộ Sale-kit bán hàng chuyên nghiệp.</p>
+            <span class="deliverable-card-hint"><span>Xem học phần</span> →</span>
           </div>
-          <div class="deliverable-card">
+                    <div class="deliverable-card is-clickable" data-popup-group="module" data-popup-idx="8" tabindex="0" role="button">
             <div class="deliverable-head">
               <span class="deliverable-index tabular">08</span>
               <span class="deliverable-icon-tile"><img src="assets/images/icons/landing-page.png" alt="" class="flaticon-icon" width="30" height="30" loading="lazy" aria-hidden="true" decoding="async"></span>
             </div>
             <p>01 Landing Page giới thiệu sản phẩm hoặc dịch vụ.</p>
+            <span class="deliverable-card-hint"><span>Xem học phần</span> →</span>
           </div>
-          <div class="deliverable-card">
+                    <div class="deliverable-card is-clickable" data-popup-group="module" data-popup-idx="9" tabindex="0" role="button">
             <div class="deliverable-head">
               <span class="deliverable-index tabular">09</span>
               <span class="deliverable-icon-tile"><img src="assets/images/icons/ai-robot.png" alt="" class="flaticon-icon" width="30" height="30" loading="lazy" aria-hidden="true" decoding="async"></span>
             </div>
             <p>01 Trợ lý A.I hỗ trợ đội ngũ bán hàng.</p>
+            <span class="deliverable-card-hint"><span>Xem học phần</span> →</span>
           </div>
-          <div class="deliverable-card">
+                    <div class="deliverable-card is-clickable" data-popup-group="module" data-popup-idx="10" tabindex="0" role="button">
             <div class="deliverable-head">
               <span class="deliverable-index tabular">10</span>
               <span class="deliverable-icon-tile"><img src="assets/images/icons/help-desk.png" alt="" class="flaticon-icon" width="30" height="30" loading="lazy" aria-hidden="true" decoding="async"></span>
             </div>
             <p>01 bản mẫu App/Chatbot chăm sóc khách hàng.</p>
+            <span class="deliverable-card-hint"><span>Xem học phần</span> →</span>
           </div>
-          <div class="deliverable-card">
+                    <div class="deliverable-card is-clickable" data-popup-group="module" data-popup-idx="11" tabindex="0" role="button">
             <div class="deliverable-head">
               <span class="deliverable-index tabular">11</span>
               <span class="deliverable-icon-tile"><img src="assets/images/icons/visual-data.png" alt="" class="flaticon-icon" width="30" height="30" loading="lazy" aria-hidden="true" decoding="async"></span>
             </div>
             <p>01 Dashboard theo dõi Marketing và bán hàng.</p>
+            <span class="deliverable-card-hint"><span>Xem học phần</span> →</span>
           </div>
-          <div class="deliverable-card">
+                    <div class="deliverable-card is-clickable" data-popup-group="module" data-popup-idx="12" tabindex="0" role="button">
             <div class="deliverable-head">
               <span class="deliverable-index tabular">12</span>
               <span class="deliverable-icon-tile"><img src="assets/images/icons/ai-brain.png" alt="" class="flaticon-icon" width="30" height="30" loading="lazy" aria-hidden="true" decoding="async"></span>
             </div>
             <p>01 mô hình CEO A.I hỗ trợ điều hành kinh doanh.</p>
+            <span class="deliverable-card-hint"><span>Xem học phần</span> →</span>
           </div>
         </div>
 
-        <div class="transparent-notice" role="note" aria-label="Lưu ý minh bạch về phạm vi hoàn thiện sản phẩm">
+                <div class="compact-notice-bar">
+          <span><strong>Lưu ý minh bạch:</strong> 12 sản phẩm hoàn thiện ở dạng bản mẫu thực hành bám sát dữ liệu doanh nghiệp.</span>
+          <button type="button" class="popup-trigger-btn" data-popup-open="transparency">
+            <span>Xem lưu ý chi tiết</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+          </button>
+        </div>
+        <div class="popup-detail-source" id="popup-src-transparency" data-popup-eyebrow="PHẠM VI BÀN GIAO MINH BẠCH" data-popup-title="Lưu ý minh bạch về phạm vi hoàn thiện 12 sản phẩm" hidden>
+<div class="transparent-notice" role="note" aria-label="Lưu ý minh bạch về phạm vi hoàn thiện sản phẩm">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="10"></circle>
             <line x1="12" y1="8" x2="12" y2="12"></line>
@@ -8084,6 +9088,7 @@
             <strong>Lưu ý minh bạch:</strong> Trong 12 giờ, học viên hoàn thành các sản phẩm ở dạng bản mẫu thực hành. Mức độ hoàn thiện và khả năng triển khai chính thức phụ thuộc vào dữ liệu đầu vào, công cụ, tài khoản và thời gian phát triển tiếp theo. Các nội dung báo giá, hợp đồng và chính sách cần được doanh nghiệp kiểm tra, phê duyệt trước khi sử dụng.
           </p>
         </div>
+        </div><!-- /popup-detail-source -->
       </div>
     </section>
 
@@ -8119,7 +9124,7 @@
                 Mang về đầy đủ <span class="cta-highlight">Sale-kit, Landing Page, Trợ lý A.I &amp; CEO Dashboard</span> dùng ngay
               </p>
               <p class="cta-banner-desc">
-                Không học lý thuyết suông. Đăng ký tham gia và chuyển khoản VietQR xác nhận suất học nhanh chóng để nhận trước bộ tài liệu chuẩn bị dữ liệu cho doanh nghiệp.
+                Học thực chiến cầm tay chỉ việc — đăng ký &amp; giữ suất nhanh qua VietQR.
               </p>
               <div class="cta-proof-pills">
                 <span class="cta-proof-pill">
@@ -8157,7 +9162,7 @@
           <div class="eyebrow">05 - HỒ SƠ GIẢNG VIÊN CHƯƠNG TRÌNH</div>
           <h2 id="giang-vien-heading">Trực tiếp dẫn dắt bởi Chuyên gia Nguyễn Đình Nam</h2>
           <p class="section-lead">
-            Hơn 20 năm kinh nghiệm thực chiến trong lĩnh vực Truyền thông, Marketing, Đào tạo và Tư vấn chiến lược doanh nghiệp cho các tập đoàn, ngân hàng và tổ chức quốc tế.
+            Hơn 20 năm thực chiến Truyền thông, Marketing &amp; Tư vấn A.I cho tập đoàn, ngân hàng và doanh nghiệp.
           </p>
         </div>
 
@@ -8206,7 +9211,15 @@
               </div>
             </div>
 
-            <div class="instructor-bio-cols">
+                        <div class="instructor-bio-compact">
+              <p>Founder &amp; CEO New Plus Media · Giám đốc Marketing IBSS Việt Nam · Giảng viên cao cấp đào tạo A.I &amp; Digital Marketing cho FPT MBA, JICA, BIDV, PVcomBank, VNPT, VSIP.</p>
+              <button type="button" class="popup-trigger-btn" data-popup-open="instructor-bio">
+                <span>Xem hồ sơ &amp; thành tích chi tiết</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+              </button>
+            </div>
+            <div class="popup-detail-source" id="popup-src-instructor-bio" data-popup-eyebrow="HỒ SƠ GIẢNG VIÊN" data-popup-title="Kinh nghiệm giảng dạy &amp; quản trị của Nguyễn Đình Nam" hidden>
+<div class="instructor-bio-cols">
               <div class="bio-panel">
                 <h3>Kinh nghiệm giảng dạy &amp; huấn luyện</h3>
                 <ul class="bio-list">
@@ -8228,7 +9241,8 @@
               </div>
             </div>
 
-            <div class="projects-box">
+                        </div><!-- /popup-detail-source -->
+<div class="projects-box">
               <h3>Dự án &amp; đối tác tiêu biểu đã triển khai</h3>
               <div class="project-tags">
                 <span class="project-tag">Ngân hàng BIDV</span>
@@ -8399,7 +9413,7 @@
                 Đặt lịch huấn luyện riêng cho đội ngũ hoặc <span class="cta-highlight">giữ chỗ khóa khai giảng gần nhất</span>
               </p>
               <p class="cta-banner-desc">
-                Nhận đề cương tùy chỉnh theo đúng ngành nghề, báo giá ưu đãi theo quy mô học viên và mở mã VietQR xác nhận đăng ký trực tiếp cùng Nguyễn Đình Nam - AI Marketing.
+                Nhận đề cương tùy chỉnh theo ngành nghề &amp; báo giá ưu đãi theo quy mô đội ngũ.
               </p>
               <div class="cta-mode-chips" role="group" aria-label="Chọn nhanh hình thức huấn luyện">
                 <button type="button" class="cta-mode-chip" data-cta-mode="In-house tại doanh nghiệp">
@@ -8813,6 +9827,34 @@
       <path d="m18 15-6-6-6 6"></path>
     </svg>
   </button>
+
+  
+  <!-- UNIVERSAL PREMIUM DETAIL POP-UP MODAL (Progressive Disclosure) -->
+  <div class="detail-modal-backdrop" id="detail-popup-modal" role="dialog" aria-modal="true" aria-labelledby="detail-modal-title" hidden>
+    <div class="detail-modal-dialog" role="document">
+      <div class="detail-modal-accent" aria-hidden="true"></div>
+      <div class="detail-modal-header">
+        <div>
+          <span class="detail-modal-eyebrow" id="detail-modal-eyebrow">THÔNG TIN CHI TIẾT</span>
+          <h3 class="detail-modal-title" id="detail-modal-title">Chi tiết nội dung</h3>
+        </div>
+        <button type="button" class="detail-modal-close" id="detail-modal-close" aria-label="Đóng cửa sổ chi tiết">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+      <div class="detail-modal-body" id="detail-modal-body"></div>
+      <div class="detail-modal-footer">
+        <div class="detail-modal-nav" id="detail-modal-nav" hidden>
+          <button type="button" class="detail-modal-nav-btn" id="detail-modal-prev">← <span>Trước</span></button>
+          <button type="button" class="detail-modal-nav-btn" id="detail-modal-next"><span>Tiếp</span> →</button>
+        </div>
+        <button type="button" class="detail-modal-cta" id="detail-modal-cta">
+          <span>Đăng ký tư vấn ngay</span>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+        </button>
+      </div>
+    </div>
+  </div>
 
   <script src="assets/js/vendor/three.min.js"></script>
   <script src="assets/js/vendor/vanta.fog.min.js"></script>
@@ -10204,6 +11246,143 @@
         }
       }, { passive: true });
       updateActiveNav();
+
+      /* 12. UNIVERSAL DETAIL POP-UP MODAL ENGINE (PROGRESSIVE DISCLOSURE) */
+      (function () {
+        var modal = document.getElementById('detail-popup-modal');
+        if (!modal) return;
+        var eyebrowEl = document.getElementById('detail-modal-eyebrow');
+        var titleEl = document.getElementById('detail-modal-title');
+        var bodyEl = document.getElementById('detail-modal-body');
+        var navEl = document.getElementById('detail-modal-nav');
+        var prevBtn = document.getElementById('detail-modal-prev');
+        var nextBtn = document.getElementById('detail-modal-next');
+        var closeBtn = document.getElementById('detail-modal-close');
+        var ctaBtn = document.getElementById('detail-modal-cta');
+
+        var moduleCards = Array.prototype.slice.call(document.querySelectorAll('.module-card.is-compact'));
+        var roleCards = Array.prototype.slice.call(document.querySelectorAll('.role-card.is-compact'));
+        var activeGroup = null;
+        var activeIndex = 0;
+        var lastTrigger = null;
+
+        function tStr(s) {
+          return (window.npmT && typeof window.npmT === 'function') ? window.npmT(s) : s;
+        }
+
+        function openModal(eyebrow, title, contentHtml, group, idx) {
+          eyebrowEl.textContent = eyebrow || tStr('THÔNG TIN CHI TIẾT');
+          titleEl.textContent = title || '';
+          bodyEl.innerHTML = contentHtml || '';
+          activeGroup = group || null;
+          activeIndex = typeof idx === 'number' ? idx : 0;
+
+          if (activeGroup === 'module' || activeGroup === 'role') {
+            navEl.hidden = false;
+          } else {
+            navEl.hidden = true;
+          }
+
+          modal.hidden = false;
+          document.body.classList.add('is-modal-open');
+          window.requestAnimationFrame(function () {
+            modal.classList.add('is-open');
+            closeBtn.focus();
+          });
+        }
+
+        function closeModal() {
+          modal.classList.remove('is-open');
+          document.body.classList.remove('is-modal-open');
+          window.setTimeout(function () {
+            if (!modal.classList.contains('is-open')) {
+              modal.hidden = true;
+            }
+          }, 220);
+          if (lastTrigger && typeof lastTrigger.focus === 'function') {
+            lastTrigger.focus();
+          }
+        }
+
+        function openGroupItem(group, idx) {
+          var list = group === 'module' ? moduleCards : roleCards;
+          if (!list.length) return;
+          var safeIdx = ((idx % list.length) + list.length) % list.length;
+          var card = list[safeIdx];
+          var src = card.querySelector('.popup-detail-source');
+          if (!src) return;
+
+          if (group === 'module') {
+            var codeEl = card.querySelector('.module-code');
+            var h4El = card.querySelector('.module-title');
+            var sessEl = card.closest('.session-group');
+            var sessBadge = sessEl ? sessEl.querySelector('.session-badge') : null;
+            var eb = (sessBadge ? sessBadge.textContent.trim() + ' · ' : '') + (codeEl ? codeEl.textContent.trim() : '');
+            openModal(eb, h4El ? h4El.textContent.trim() : '', src.innerHTML, 'module', safeIdx);
+          } else {
+            var h3El = card.querySelector('h3');
+            openModal(tStr('ĐỐI TƯỢNG THAM GIA'), h3El ? h3El.textContent.trim() : '', src.innerHTML, 'role', safeIdx);
+          }
+        }
+
+        function openNamedSource(id) {
+          var src = document.getElementById('popup-src-' + id);
+          if (!src) return;
+          var eb = tStr(src.getAttribute('data-popup-eyebrow') || 'THÔNG TIN CHI TIẾT');
+          var tt = tStr(src.getAttribute('data-popup-title') || '');
+          openModal(eb, tt, src.innerHTML, null, 0);
+        }
+
+        document.addEventListener('click', function (e) {
+          var named = e.target.closest('[data-popup-open]');
+          if (named) {
+            e.preventDefault();
+            lastTrigger = named;
+            openNamedSource(named.getAttribute('data-popup-open'));
+            return;
+          }
+          var grouped = e.target.closest('[data-popup-group]');
+          if (grouped) {
+            e.preventDefault();
+            lastTrigger = grouped;
+            var g = grouped.getAttribute('data-popup-group');
+            var i = parseInt(grouped.getAttribute('data-popup-idx'), 10) || 0;
+            openGroupItem(g, i);
+          }
+        });
+
+        document.addEventListener('keydown', function (e) {
+          if (!modal.hidden && e.key === 'Escape') {
+            closeModal();
+            return;
+          }
+          if (!modal.hidden && activeGroup && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')) {
+            openGroupItem(activeGroup, activeIndex + (e.key === 'ArrowRight' ? 1 : -1));
+            return;
+          }
+          if ((e.key === 'Enter' || e.key === ' ') && e.target && e.target.matches('[role="button"][data-popup-group], [role="button"][data-popup-open]')) {
+            e.preventDefault();
+            e.target.click();
+          }
+        });
+
+        modal.addEventListener('click', function (e) {
+          if (e.target === modal) closeModal();
+        });
+        closeBtn.addEventListener('click', closeModal);
+        prevBtn.addEventListener('click', function () {
+          if (activeGroup) openGroupItem(activeGroup, activeIndex - 1);
+        });
+        nextBtn.addEventListener('click', function () {
+          if (activeGroup) openGroupItem(activeGroup, activeIndex + 1);
+        });
+        ctaBtn.addEventListener('click', function () {
+          closeModal();
+          var formSec = document.getElementById('form');
+          if (formSec) formSec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      })();
+
       /* 11. INITIALIZE 3-LANGUAGE ENGINE (VI DEFAULT | EN | ZH) */
       if (window.NPM_I18N && typeof window.NPM_I18N.init === 'function') {
         window.NPM_I18N.init();
