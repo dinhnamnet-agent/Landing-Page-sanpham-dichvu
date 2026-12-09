@@ -1,0 +1,15 @@
+{
+  "name": "nam-nguyen-landing-page-ui-ux-marketplace",
+  "owner": {
+    "name": "Nam Nguyen - New Plus Media",
+    "url": "https://www.npm.vn"
+  },
+  "plugins": [
+    {
+      "name": "Landing-Page-sanpham-dichvu",
+      "source": "./",
+      "description": "Executive Course Landing Page Agent with UI/UX Pro Max v2.15, GSAP v3.15.1, Motion.dev 60fps, VI/EN/ZH i18n, and SePay Mini CRM.",
+      "version": "1.0.0"
+    }
+  ]
+}

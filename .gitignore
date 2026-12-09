@@ -1,0 +1,18 @@
+# Secrets & Local Environment
+.env
+.env.local
+.env.*.local
+
+# Local Databases & Binaries
+*.sqlite
+*.sqlite-journal
+*.db
+data/
+bin/*.exe
+
+# Dependencies & Build Artifacts
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

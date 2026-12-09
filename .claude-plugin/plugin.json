@@ -1,0 +1,11 @@
+{
+  "name": "Landing-Page-sanpham-dichvu",
+  "version": "1.0.0",
+  "description": "Landing-Page-sanpham-dichvu: Course Landing Page Pro Max with 3-Slide Hero, GSAP v3.15.1, Motion.dev 60fps, 3-Language VI/EN/ZH, SePay VietQR & Mini CRM.",
+  "author": {
+    "name": "Nam Nguyen - New Plus Media",
+    "url": "https://npm.vn/namnguyen"
+  },
+  "skills": "../.claude/skills",
+  "license": "MIT"
+}

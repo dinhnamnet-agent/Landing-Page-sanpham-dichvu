@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0",
+  "name": "landing-page-ui-ux-agent-nam-nguyen",
+  "displayName": "Landing-Page-sanpham-dichvu",
+  "version": "1.0.0",
+  "plugins": [
+    {
+      "id": "Landing-Page-sanpham-dichvu",
+      "path": "./Landing-Page-sanpham-dichvu",
+      "skills": [
+        "../../.claude/skills/Landing-Page-sanpham-dichvu"
+      ],
+      "compatibleAgents": [
+        "antigravity",
+        "claude-code",
+        "cursor",
+        "codex",
+        "windsurf",
+        "chatgpt"
+      ]
+    }
+  ]
+}

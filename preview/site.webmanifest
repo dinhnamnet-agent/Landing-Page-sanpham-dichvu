@@ -1,0 +1,17 @@
+{
+  "name": "Khóa Học Phát Triển Kinh Doanh Bằng A.I | Nguyễn Đình Nam",
+  "short_name": "Nam Nguyen AI",
+  "description": "Khóa huấn luyện doanh nghiệp 04 buổi (12 giờ - 13 học phần - 12 sản phẩm thực chiến) cùng Nguyễn Đình Nam - AI Marketing.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#030B18",
+  "theme_color": "#071D35",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "assets/images/logos/logo-symbol-dark.png",
+      "sizes": "360x330",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://www.npm.vn/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://www.npm.vn/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.npm.vn/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.npm.vn/?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.npm.vn/" />
+    <image:image>
+      <image:loc>https://www.npm.vn/assets/images/og-feature-phat-trien-kinh-doanh-ai.jpg</image:loc>
+      <image:title>Khóa Học Phát Triển Kinh Doanh Bằng A.I | Nguyễn Đình Nam</image:title>
+      <image:caption>Ảnh đại diện chính thức khóa huấn luyện doanh nghiệp 04 buổi - 13 học phần - 12 sản phẩm thực chiến Marketing, Bán hàng và CEO A.I.</image:caption>
+      <image:geo_location>Ho Chi Minh City, Vietnam</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.npm.vn/assets/images/dao-tao-ai-thuc-chien-lop-hoc.jpg</image:loc>
+      <image:title>Lớp huấn luyện Phát Triển Kinh Doanh Bằng A.I thực chiến</image:title>
+      <image:caption>Giảng viên Nguyễn Đình Nam trực tiếp hướng dẫn học viên doanh nghiệp thực hành A.I trên dữ liệu thật ngay tại lớp.</image:caption>
+      <image:geo_location>Ho Chi Minh City, Vietnam</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.npm.vn/assets/images/giang-vien-nguyen-dinh-nam.jpg</image:loc>
+      <image:title>Giảng viên Nguyễn Đình Nam - CEO New Plus Media</image:title>
+      <image:caption>Chân dung Giảng viên Nguyễn Đình Nam - Chuyên gia hơn 20 năm kinh nghiệm Marketing, Truyền thông và Tư vấn A.I Doanh nghiệp.</image:caption>
+      <image:geo_location>Ho Chi Minh City, Vietnam</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.npm.vn/assets/images/visual-buoi1-chien-luoc-pheu-ai.jpg</image:loc>
+      <image:title>Buổi 01 - Chiến lược Marketing và Phễu chuyển đổi A.I</image:title>
+      <image:caption>Minh họa hệ thống phân tích sản phẩm, USP, chân dung khách hàng và phễu bán hàng bằng A.I.</image:caption>
+      <image:geo_location>Ho Chi Minh City, Vietnam</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.npm.vn/assets/images/visual-buoi2-content-video-ai.jpg</image:loc>
+      <image:title>Buổi 02 - Content Marketing, Hình ảnh và Video A.I đa kênh</image:title>
+      <image:caption>Minh họa nhà máy sản xuất kế hoạch Content 30-90 ngày, hình ảnh quảng cáo và Video A.I.</image:caption>
+      <image:geo_location>Ho Chi Minh City, Vietnam</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.npm.vn/assets/images/visual-buoi3-tro-ly-ban-hang-ai.jpg</image:loc>
+      <image:title>Buổi 03 - Sale-kit, Landing Page và Trợ lý A.I Bán hàng</image:title>
+      <image:caption>Minh họa bộ Sale-kit, Landing Page chuyển đổi cao và Trợ lý A.I hỗ trợ đội ngũ bán hàng.</image:caption>
+      <image:geo_location>Ho Chi Minh City, Vietnam</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.npm.vn/assets/images/visual-buoi4-ceo-ai-dashboard.jpg</image:loc>
+      <image:title>Buổi 04 - App CSKH, Dashboard KPI và CEO A.I điều hành</image:title>
+      <image:caption>Minh họa App báo giá chăm sóc khách hàng, Dashboard đo lường KPI và Trợ lý CEO A.I.</image:caption>
+      <image:geo_location>Ho Chi Minh City, Vietnam</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.npm.vn/assets/images/huan-luyen-bidv-ai-kinh-doanh.jpg</image:loc>
+      <image:title>Huấn luyện A.I Kinh doanh tại Ngân hàng BIDV</image:title>
+      <image:caption>Chương trình huấn luyện Phát Triển Kinh Doanh Bằng A.I trực tiếp cho đội ngũ Ngân hàng BIDV.</image:caption>
+      <image:geo_location>Ho Chi Minh City, Vietnam</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.npm.vn/assets/images/huan-luyen-pvcombank-ai-kinh-doanh.jpg</image:loc>
+      <image:title>Huấn luyện A.I Kinh doanh tại Ngân hàng PVcomBank</image:title>
+      <image:caption>Lớp thực hành ứng dụng A.I trong Marketing và Bán hàng tại Ngân hàng PVcomBank.</image:caption>
+      <image:geo_location>Ho Chi Minh City, Vietnam</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.npm.vn/assets/images/huan-luyen-doanh-nghiep-tphcm-binh-duong.jpg</image:loc>
+      <image:title>Đào tạo A.I Doanh nghiệp TP.HCM - Bình Dương</image:title>
+      <image:caption>Khóa huấn luyện Phát Triển Kinh Doanh Bằng A.I cho cộng đồng doanh nghiệp TP.HCM và Bình Dương.</image:caption>
+      <image:geo_location>Ho Chi Minh City, Vietnam</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.npm.vn/assets/images/huan-luyen-lam-chu-ai-kinh-doanh.jpg</image:loc>
+      <image:title>Chương trình Làm chủ A.I Kinh doanh cho lãnh đạo</image:title>
+      <image:caption>Huấn luyện thực chiến làm chủ hệ thống A.I Kinh doanh dành cho lãnh đạo và quản lý doanh nghiệp.</image:caption>
+      <image:geo_location>Ho Chi Minh City, Vietnam</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.npm.vn/assets/images/huan-luyen-fpt-telecom-digital-marketing.jpg</image:loc>
+      <image:title>Huấn luyện Digital Marketing tại FPT Telecom</image:title>
+      <image:caption>Chương trình huấn luyện Digital Marketing thực chiến do Nguyễn Đình Nam giảng dạy tại FPT Telecom.</image:caption>
+      <image:geo_location>Ho Chi Minh City, Vietnam</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.npm.vn/assets/images/huan-luyen-vjcc-jica-giam-doc-cap-cao.jpg</image:loc>
+      <image:title>Huấn luyện Giám đốc cấp cao tại VJCC - JICA</image:title>
+      <image:caption>Khóa đào tạo dành cho Giám đốc cấp cao tại Viện Phát triển Nguồn nhân lực Việt Nam - Nhật Bản (VJCC - JICA).</image:caption>
+      <image:geo_location>Ho Chi Minh City, Vietnam</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.npm.vn/assets/images/huan-luyen-vnpt-dong-nai.jpg</image:loc>
+      <image:title>Huấn luyện ứng dụng A.I tại VNPT Đồng Nai</image:title>
+      <image:caption>Chương trình huấn luyện ứng dụng A.I trong kinh doanh và dịch vụ tại VNPT Đồng Nai.</image:caption>
+      <image:geo_location>Ho Chi Minh City, Vietnam</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.npm.vn/assets/images/huan-luyen-doanh-nghiep-khanh-hoa.jpg</image:loc>
+      <image:title>Huấn luyện A.I Doanh nghiệp tại Khánh Hòa</image:title>
+      <image:caption>Khóa đào tạo ứng dụng A.I trong Marketing và bán hàng cho doanh nghiệp tỉnh Khánh Hòa.</image:caption>
+      <image:geo_location>Ho Chi Minh City, Vietnam</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.npm.vn/assets/images/huan-luyen-doanh-nghiep-tay-ninh.jpg</image:loc>
+      <image:title>Huấn luyện A.I Doanh nghiệp tại Tây Ninh</image:title>
+      <image:caption>Chương trình huấn luyện xây dựng hệ thống Marketing và Bán hàng bằng A.I tại Tây Ninh.</image:caption>
+      <image:geo_location>Ho Chi Minh City, Vietnam</image:geo_location>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.npm.vn/chinh-sach-bao-mat.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.npm.vn/dieu-khoan-su-dung.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.npm.vn/chinh-sach-thanh-toan.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+</urlset>
